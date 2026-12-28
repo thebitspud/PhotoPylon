@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <path d="M9 59 A51 21 0 0 1 111.45 60" fill="none" stroke="#73BBFC" stroke-width="3" transform="rotate(-20 60 60)"/>
+  <path d="M60 9 60 52 31 52 Z" fill="#A5D8FF"/>
+  <path d="M60 9 89 52 60 52 Z" fill="#73BBFC"/>
+  <path d="M31 52 60 52 60 111 Z" fill="#6399ED"/>
+  <path d="M89 52 60 111 60 52 Z" fill="#3B70C7"/>
+  <path d="M60 33 72 52 60 78 48 52 Z" fill="#D5EEFF"/>
+  <path d="M9 59 A51 21 0 0 0 111.45 60" fill="none" stroke="#73BBFC" stroke-width="3" transform="rotate(-20 60 60)"/>
+</svg>
