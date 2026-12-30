@@ -1,0 +1,16 @@
+services:
+  db:
+    image: postgres:19-alpine
+    environment:
+      POSTGRES_USER: photopylon
+      POSTGRES_DB: photopylon
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
+    volumes:
+      - pgdata19:/var/lib/postgresql
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -U photopylon -d photopylon']
+      interval: 3s
+      timeout: 3s
+      retries: 15
+volumes:
+  pgdata19:

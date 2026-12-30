@@ -1,0 +1,9 @@
+{
+  "compilerOptions": {
+    "module": "NodeNext",
+    "types": [],
+    "lib": ["ES2023"]
+  },
+  "extends": "../../tooling/configs/typescript/base.json",
+  "include": ["src", "tests"]
+}
