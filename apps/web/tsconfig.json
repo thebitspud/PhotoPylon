@@ -1,0 +1,11 @@
+{
+  "extends": "../../tooling/configs/typescript/base.json",
+  "compilerOptions": {
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "jsx": "react-jsx",
+    "noEmit": true,
+    "types": ["@rsbuild/core/types"]
+  },
+  "include": ["src", "tests", "rsbuild.config.ts"]
+}

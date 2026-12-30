@@ -1,0 +1,20 @@
+{
+  "name": "@photopylon/web",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "@photopylon/contracts": "workspace:*"
+  },
+  "devDependencies": {
+    "@rsbuild/core": "^2.3.10",
+    "@rsbuild/plugin-react": "^2.1.1",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "6.0.3"
+  }
+}

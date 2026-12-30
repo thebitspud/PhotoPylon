@@ -1,3 +1,10 @@
+### PROJECT-SPECIFIC ###
+
+# JetBrains IDE files
+.idea/
+
+### NODE DEFAULTS ###
+
 # Logs
 logs
 *.log
