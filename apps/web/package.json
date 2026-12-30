@@ -6,9 +6,9 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
+    "@photopylon/contracts": "workspace:*",
     "react": "^19.3.1",
-    "react-dom": "^19.3.1",
-    "@photopylon/contracts": "workspace:*"
+    "react-dom": "^19.3.1"
   },
   "devDependencies": {
     "@rsbuild/core": "^2.3.10",

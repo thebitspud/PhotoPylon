@@ -8,7 +8,7 @@ Run `pnpm format` and `pnpm check`. For UI changes, verify the page in a browser
 
 Place Vitest tests in the owning workspace's tests directory and Playwright specs in `tooling/tests/e2e`. The commands `pnpm test:unit` and `pnpm test:e2e` are reserved for those suites and will report no tests until specs exist. Add each suite to CI when its first tests land. The current `pnpm test` checks package manifests only.
 
-Document changes to package boundaries in docs/decisions and update `tooling/tests/repository.test.mjs` alongside the manifests.
+Document changes to package boundaries in docs/decisions and update `tooling/tests/architecture.test.mjs` alongside the manifests.
 
 ## Dependency updates
 
