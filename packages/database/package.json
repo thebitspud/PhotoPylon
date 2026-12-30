@@ -2,16 +2,16 @@
   "name": "@photopylon/database",
   "private": true,
   "type": "module",
-  "devDependencies": {
-    "typescript": "6.0.3",
-    "@types/pg": "^8.23.1",
-    "@types/node": "^26.6.12"
-  },
   "scripts": {
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "pg": "^8.23.1",
-    "kysely": "^0.29.10"
+    "kysely": "^0.29.10",
+    "pg": "^8.23.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/pg": "^8.23.1",
+    "typescript": "6.0.3"
   }
 }

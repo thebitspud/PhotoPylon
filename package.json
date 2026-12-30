@@ -7,26 +7,26 @@
     "node": "26.x"
   },
   "scripts": {
-    "lint": "eslint . --max-warnings 0",
+    "check": "pnpm lint && pnpm format:check && pnpm typecheck && pnpm test:architecture",
+    "db:down": "docker compose --project-name photopylon --env-file .env -f deployment/compose.yml -f deployment/compose.dev.yml down",
+    "db:up": "docker compose --project-name photopylon --env-file .env -f deployment/compose.yml -f deployment/compose.dev.yml up -d --wait db",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
-    "typecheck": "pnpm -r typecheck",
-    "test": "node --test tooling/tests/repository.test.mjs",
-    "test:unit": "vitest run apps packages",
+    "lint": "eslint . --max-warnings 0",
+    "test:architecture": "node --test tooling/tests/architecture.test.mjs",
     "test:e2e": "playwright test --config tooling/tests/playwright.config.ts",
-    "check": "pnpm lint && pnpm format:check && pnpm typecheck && pnpm test",
-    "db:up": "docker compose --project-name photopylon --env-file .env -f deployment/compose.yml -f deployment/compose.dev.yml up -d --wait db",
-    "db:down": "docker compose --project-name photopylon --env-file .env -f deployment/compose.yml -f deployment/compose.dev.yml down"
+    "test:unit": "vitest run apps packages",
+    "typecheck": "pnpm -r typecheck"
   },
+  "prettier": "./tooling/configs/prettier/config.json",
   "devDependencies": {
-    "typescript": "6.0.3",
-    "eslint": "^10.17.0",
     "@eslint/js": "^10.0.1",
-    "typescript-eslint": "^8.79.0",
-    "prettier": "^3.10.3",
+    "@playwright/test": "^1.66.1",
+    "eslint": "^10.17.0",
     "eslint-plugin-react-hooks": "^7.1.1",
-    "vitest": "^5.1.2",
-    "@playwright/test": "^1.66.1"
-  },
-  "prettier": "./tooling/configs/prettier/config.json"
+    "prettier": "^3.10.3",
+    "typescript": "6.0.3",
+    "typescript-eslint": "^8.79.0",
+    "vitest": "^5.1.2"
+  }
 }

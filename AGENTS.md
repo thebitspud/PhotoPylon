@@ -5,6 +5,7 @@
 PhotoPylon is a TypeScript monorepo which uses pnpm workspaces to implement a modular monolith architecture
 
 This repository (`PhotoPylon/`) is structured as follows:
+
 - `.github/` - CI/CD and repository governance
 - `apps/` - Executable application workspaces
   - `server/` - Fastify backend
@@ -56,6 +57,7 @@ This repository (`PhotoPylon/`) is structured as follows:
 - Keep Fastify construction separate from network binding for injection tests
 
 ## Database conventions
+
 - All schema changes must be represented by committed migrations
 - Previously released migrations must not be modified
 - Foreign keys, uniqueness and integrity constraints should be enforced by PostgreSQL
@@ -64,6 +66,7 @@ This repository (`PhotoPylon/`) is structured as follows:
 - SQL queries should live in the relevant feature repository rather than in route handlers
 
 # Dependency management
+
 - Prefer the latest stable, mutually compatible releases when introducing dependencies
 - Prefer the latest active LTS release for Node.js
 - Prefer the latest stable PostgreSQL major release for new deployments
@@ -93,6 +96,7 @@ Add or update tests when modifying application behaviour
 - Do not perform destructive database or filesystem operations without explicit authorization
 
 ## Stylistic preferences
+
 - Writing should always be concise and human-readable
 - Avoid unnecessary use of jargon
 - Always use the Oxford comma where relevant
