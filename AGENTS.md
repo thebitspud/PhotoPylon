@@ -102,6 +102,7 @@ Add or update tests when modifying application behaviour
 - Always use the Oxford comma where relevant
 - Keep emoji use to a minimum
 - Prefer brackets, colons, and commas over em dashes
+- Periods as punctuation should only be used inside multi-sentence descriptions
 
 ## Documentation
 
