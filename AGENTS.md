@@ -23,12 +23,15 @@ This repository (`PhotoPylon/`) is structured as follows:
 - Avoid excessive use of inline comments
 - Refactor repetitive snippets into reusable functions
 - Follow existing conventions before introducing new patterns
+- Long functions that perform multiple tasks should be separated into parts containing distinct responsibilities
 - Keep changes contained to the tightest possible scope
 - Avoid unrelated refactoring and other slop activities
 
 ## Project-wide conventions
 
 - Always use strict TypeScript and ESM
+- Always use named exports instead of `export default`
+- Do not use the `Array` or `Object` literals
 - Import other workspaces through their public package names
 - Keep persistence types out of contracts
 - All applications must remain independent of each other's sources
@@ -95,7 +98,7 @@ Add or update tests when modifying application behaviour
 - Treat uploaded files and metadata as untrusted input
 - Do not perform destructive database or filesystem operations without explicit authorization
 
-## Stylistic preferences
+## Prose guidelines
 
 - Writing should always be concise and human-readable
 - Avoid unnecessary use of jargon
