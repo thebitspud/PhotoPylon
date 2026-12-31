@@ -16,11 +16,12 @@
     "test:architecture": "node --test tooling/tests/architecture.test.mjs",
     "test:e2e": "playwright test --config tooling/tests/playwright.config.ts",
     "test:unit": "vitest run apps packages",
-    "typecheck": "pnpm -r typecheck"
+    "typecheck": "tsc -p tsconfig.tooling.json && pnpm -r typecheck"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@playwright/test": "^1.66.1",
+    "@types/node": "26.6.12",
     "eslint": "^10.17.0",
     "eslint-plugin-react-hooks": "^7.1.1",
     "eslint-plugin-simple-import-sort": "^14.0.0",
