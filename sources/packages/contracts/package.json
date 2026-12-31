@@ -1,0 +1,14 @@
+{
+  "name": "@photopylon/contracts",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc"
+  },
+  "dependencies": {
+    "typebox": "^1.4.13"
+  },
+  "devDependencies": {
+    "typescript": "6.0.3"
+  }
+}

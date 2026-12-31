@@ -5,15 +5,20 @@ permissions:
 jobs:
   verify:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: sources
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
         with:
-          node-version-file: .node-version
+          node-version-file: sources/.node-version
       - uses: pnpm/action-setup@v6
+        with:
+          package_json_file: sources/package.json
       - run: pnpm install --frozen-lockfile
       - run: pnpm check
-      - run: cp .env.example .env
+      - run: cp packages/database/.env.example .env
       - run: pnpm db:up
-      - if: always() && hashFiles('.env') != ''
+      - if: always() && hashFiles('sources/.env') != ''
         run: pnpm db:down
