@@ -22,9 +22,9 @@ Organize future domain work under `apps/server/src/modules` and `apps/web/src/fe
 
 Run `pnpm format` and `pnpm check`. For UI changes, verify the page in a browser and include screenshots. Explain the behavior, the tests performed, and any configuration changes in your pull request. Review generated code with the same care as handwritten code.
 
-Place Vitest tests in the owning workspace's tests directory and Playwright specs in `tooling/tests/e2e`. The commands `pnpm test:unit` and `pnpm test:e2e` are reserved for those suites and will report no tests until specs exist. Add each suite to CI when its first tests land. `pnpm check` includes `pnpm test:architecture`, which checks package manifests and Node version alignment.
+Place Vitest tests in the owning workspace's tests directory and Playwright specs in `tooling/tests/e2e`. The commands `pnpm test:unit` and `pnpm test:e2e` are reserved for those suites and will report no tests until specs exist. Add each suite to CI when its first tests land. `pnpm check` includes `pnpm test:architecture`, which checks workspace membership, dependency declarations, import boundaries, and Node version alignment. Run `pnpm typecheck` to check shared tooling and all workspaces.
 
-Document changes to package boundaries in [the decision log](../decisions/) and update `tooling/tests/architecture.test.mjs` alongside the manifests.
+Document changes to package boundaries in [the decision log](../decisions/) and update `tooling/workspaces.mjs` and its tests in `tooling/tests/architecture.test.mjs` alongside the manifests. Declare internal dependencies in `dependencies` using `workspace:*`. Import them by their public package names.
 
 ## Dependency updates
 

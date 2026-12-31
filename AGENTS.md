@@ -37,8 +37,6 @@ This repository (`PhotoPylon/`) is structured as follows:
 - Import other workspaces through their public package names
 - Keep persistence types out of contracts
 - All applications must remain independent of each other's sources
-- Update the lockfile with pnpm when dependencies change
-- Verify peer compatibility before upgrades and document intentional version holds
 
 ## Web client conventions
 
@@ -80,6 +78,8 @@ This repository (`PhotoPylon/`) is structured as follows:
 - Commit the lockfile and use frozen installations in CI
 - Document intentional version restrictions and their rationale
 - Review major dependency upgrades independently of feature development
+- Update the lockfile with pnpm when dependencies change
+- Verify peer compatibility before upgrades and document intentional version holds
 
 ## Testing and verification
 
