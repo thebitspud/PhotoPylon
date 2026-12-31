@@ -1,5 +1,5 @@
 {
-  "extends": "../../tooling/configs/typescript/base.json",
+  "extends": "../../tooling/configs/typescript/tsconfig.json",
   "compilerOptions": {
     "module": "ESNext",
     "moduleResolution": "Bundler",

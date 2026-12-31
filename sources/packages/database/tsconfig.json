@@ -4,6 +4,6 @@
     "types": ["node"],
     "lib": ["ES2023"]
   },
-  "extends": "../../tooling/configs/typescript/base.json",
+  "extends": "../../tooling/configs/typescript/tsconfig.json",
   "include": ["src", "tests", "scripts"]
 }
