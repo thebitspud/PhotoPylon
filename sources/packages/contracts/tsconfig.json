@@ -1,9 +1,4 @@
 {
-  "compilerOptions": {
-    "module": "NodeNext",
-    "types": [],
-    "lib": ["ES2023"]
-  },
   "extends": "../../tsconfig.json",
   "include": ["src", "tests"]
 }
