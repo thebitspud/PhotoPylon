@@ -6,15 +6,17 @@ PhotoPylon is a TypeScript monorepo which uses pnpm workspaces to implement a mo
 
 This repository (`PhotoPylon/`) is structured as follows:
 
+- `AGENTS.md` - You are here
 - `.github/` - CI/CD and repository governance
-- `apps/` - Executable application workspaces
-  - `server/` - Fastify backend
-  - `web/` - React frontend powered by Rsbuild
-- `packages/` - Independently managed internal dependencies
-  - `contracts/` - Shared API schemas and typings
-  - `database/` - PostgreSQL interface, migrations, and seeds
-- `tooling/` - Development tooling and E2E tests
-- `deployment/` - Containers and operational infrastructure
+- `sources/` - All code and scripts, development starts here
+  - `apps/` - Executable application workspaces
+    - `server/` - Fastify backend
+    - `web/` - React frontend powered by Rsbuild
+  - `packages/` - Independently managed internal dependencies
+    - `contracts/` - Shared API schemas and typings
+    - `database/` - PostgreSQL interface, migrations, and seeds
+  - `tooling/` - Development tooling and E2E tests
+  - `deployment/` - Containers and operational infrastructure
 - `docs/` - Architectural decisions, development guides, and feature specifications
 
 ## Development principles
@@ -30,8 +32,8 @@ This repository (`PhotoPylon/`) is structured as follows:
 ## Project-wide conventions
 
 - Always use strict TypeScript and ESM
-- Always use named exports instead of `export default`
-- Do not use the `Array` or `Object` literals
+- Use named exports except where tooling requires a default configuration export
+- Do not use the `Array` or `Object` constructors
 - Import other workspaces through their public package names
 - Keep persistence types out of contracts
 - All applications must remain independent of each other's sources
@@ -42,7 +44,7 @@ This repository (`PhotoPylon/`) is structured as follows:
 
 - Use functional React components
 - Avoid unnecessary calls to useEffect when possible
-- React Compiler is active, so useMemo and useCallback are not allowed
+- Do not use `useMemo` or `useCallback`
 - Use TanStack Query for server state
 - Prefer local component state over global state where practical
 - Keep feature-specific components, hooks, and state within their feature
@@ -63,12 +65,12 @@ This repository (`PhotoPylon/`) is structured as follows:
 
 - All schema changes must be represented by committed migrations
 - Previously released migrations must not be modified
-- Foreign keys, uniqueness and integrity constraints should be enforced by PostgreSQL
+- Foreign keys, uniqueness, and integrity constraints should be enforced by PostgreSQL
 - Database types should be generated where practical
 - Development seed data must be synthetic and reproducible
 - SQL queries should live in the relevant feature repository rather than in route handlers
 
-# Dependency management
+## Dependency management
 
 - Prefer the latest stable, mutually compatible releases when introducing dependencies
 - Prefer the latest active LTS release for Node.js
