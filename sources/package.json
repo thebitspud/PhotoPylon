@@ -23,6 +23,7 @@
     "@playwright/test": "^1.66.1",
     "eslint": "^10.17.0",
     "eslint-plugin-react-hooks": "^7.1.1",
+    "eslint-plugin-simple-import-sort": "^14.0.0",
     "prettier": "^3.10.3",
     "typescript": "6.0.3",
     "typescript-eslint": "^8.79.0",
