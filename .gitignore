@@ -3,6 +3,10 @@
 # JetBrains IDE files
 .idea/
 
+# Playwright
+test-results/
+playwright-report/
+
 ### NODE DEFAULTS ###
 
 # Logs
